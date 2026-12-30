@@ -40,7 +40,7 @@ $$
 \angle OBC = \angle BCO = \beta
 $$
 
-By the triangle angle sum theorem(*Elements*, Book I, Proposition 32),
+By the triangle angle sum theorem(*Elements*, Book I, Proposition 32 → 주석(3)),
 
 $$
 2\alpha + 2\beta = 180^\circ
@@ -77,7 +77,8 @@ $$
 \end{aligned}
 $$
 
-\(3) 유클리드의 《원론》(*Elements*), Book I, Proposition 32는 삼각형의 내각의 합은 180°(2 right angles), 외각의 합은 그와 이웃하지 않는 내각의 합과 같음을 증명.
+\(3) 유클리드의 《원론》(*Elements*), Book I, Proposition 32는 삼각형의 내각의 합은 180°(2 right angles), 외각의 합은 그와 이웃하지 않는 내각의 합과 같음을 증명(→ 주석(2.1)과 주석(3.1) 참조).
+
 ![](4-elements-book1-prop32.svg){width=70% fig-align="center"}
 
 \(3.1) 유클리드의 《원론》(*Elements*), Book I, Proposition 29: Parallel lines produce equal alternate interior angles and corresponding angles(평행선은 크기가 같은 엇각과 동위각을 만든다).
