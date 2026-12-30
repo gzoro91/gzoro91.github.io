@@ -86,7 +86,7 @@ $$
 
 \(4) *Elements*, Book I, Proposition 5는 두 변의 길이가 같은 이등변삼각형에서 두 밑각(base angles)의 크기가 같음을 SAS 합동으로 증명("**Pons Asinorum**(Bridge of Asses)"). *Elements*에서는 초기의 소수 명제(propositions)만으로 위 명제를 증명하기 위하여 다소 복잡한 SAS 합동 증명을 사용하였으나, 이등변삼각형의 꼭지각을 이등분한 뒤, SAS 합동을 적용하여 간단히 증명 가능.
 
-\(5) Diogenes Laertius의 *Lives of Eminent Philosophers*에서 Pamphila of Epidaurus가 탈레스(Thales)가 위 정리를 최초로 주장했다고 적는다. 다만, Diogenes Laertius는 피타고라스(Pythagoras)를 최초 주장자로 언급하는 주장도 소개하였다.
+\(5) Diogenes Laertius의 *Lives of Eminent Philosophers*에서 Pamphila of Epidaurus가 탈레스(Thales)가 원에 직각삼각형을 내접시킨 최초의 인물이라고 적는다. 다만, Diogenes Laertius는 같은 대목에서 피타고라스(Pythagoras)를 관련 인물로 언급하는 주장(by Apollodorus the calculator)도 소개하였다.
 
 \(6) 기원전 6세기경 밀레토스(Miletus)는 소아시아의 번성한 이오니아계(Ionian) 항구 도시였다.
 
