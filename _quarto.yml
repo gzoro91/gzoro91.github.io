@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  resources: "google1d73628d7912efc5.html"
 
 website:
   title: "Path of Reason"
