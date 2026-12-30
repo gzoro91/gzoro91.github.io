@@ -1,6 +1,7 @@
 ---
 title: "Thales's Theorem"
 date: 2026-12-29
+date-modified: 2026-12-30
 categories: [BCE, Mathematics, Geometry]
 image: 6-miletos-street.png
 draft: false
@@ -93,10 +94,14 @@ $$
 
 ![Source: [Maps of Turkey – Miletus Bay Silting Evolution Map](https://www.mapsof.net/turkey/miletus-bay-silting-evolution-map)](5-miletus.jpg){fig-align="center"}
 
-![c.500 BCE Miletus. *ChatGPT 생성 이미지*](6-miletos-street.png){fig-align="center"}
+![Miletus, c.600 BCE. *ChatGPT 생성 이미지*](6-miletos-street.png){fig-align="center"}
 
 \(7) 기원전 6세기경, 중국은 춘추시대(春秋時代, 770-476 BCE)에 해당하였다.
 
-![c.500 BCE 임치(臨淄, 제나라 수도). *ChatGPT 생성 이미지*](7-linzi-550bc.png){fig-align="center"}
+![임치(臨淄, 제나라(齊國) 수도), c.600 BCE. *ChatGPT 생성 이미지*](7-linzi-600bc.png){fig-align="center"}
+
+::: {style="text-align: center; font-size: 0.85em; color: gray;"}
+제나라(齊國)는 기원전 11세기경 주 무왕이 강상(姜尙, 주나라 문왕이 "우리 선조 태공께서 오랫동안 기다리던 인재"라는 뜻으로 부른 '태공망(太公望)'을 따 강태공이라고도 알려져 있다)을 제후로 봉하면서 성립하였으며, 기원전 7세기에는 제환공(齊桓公)이 춘추오패(春秋五霸)의 첫 번째 패자로 등장하였다.
+:::
 
 \(7.1) 공자(孔子)는 기원전 551년경 출생했다고 한다.

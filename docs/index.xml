@@ -10,7 +10,200 @@
 <atom:link href="https://gzoro91.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>A pursuit of understanding for its own sake</description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Mon, 28 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
+<item>
+  <title>Pythagorean Theorem</title>
+  <link>https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="pythagorean-theorem피타고라스의-정리" class="level2">
+<h2 class="anchored" data-anchor-id="pythagorean-theorem피타고라스의-정리">1. Pythagorean Theorem(피타고라스의 정리)</h2>
+<section id="가.-statement" class="level3">
+<h3 class="anchored" data-anchor-id="가.-statement">가. Statement</h3>
+<p>In a right-angled triangle, the area of the square constructed on the hypotenuse is equal to the sum of the areas of the squares constructed on the other two sides.</p>
+<p>Let <img src="https://latex.codecogs.com/png.latex?ABC"> be a right-angled triangle, where <img src="https://latex.codecogs.com/png.latex?%5Cangle%20BAC%20=%2090%5E%5Ccirc">.</p>
+<p>Then,</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0ABC%5E2%20=%20AB%5E2%20+%20AC%5E2%0A"></p>
+</section>
+<section id="나.-proof" class="level3">
+<h3 class="anchored" data-anchor-id="나.-proof">나. Proof</h3>
+<p>피타고라스의 정리를 증명하는 방법은 많으나(Elisha Scott Loomis는 1940년 <em>The Pythagorean Proposition</em>에서 370가지의 증명을 모았다고 밝혔다), 여기서는 유클리드의 《원론》(<em>Elements</em>)에서 제시한 증명인 풍차 증명(“The windmill proof”)을 사용하였다(<em>Elements</em>, Book I, Proposition 47).</p>
+<section id="construction" class="level4">
+<h4 class="anchored" data-anchor-id="construction">(1) Construction</h4>
+<p>Let <img src="https://latex.codecogs.com/png.latex?ABC"> be a right-angled triangle, having the right angle at <img src="https://latex.codecogs.com/png.latex?A">.</p>
+<p>Construct(by Euclid’s <em>Elements</em>, Book I, Proposition 46):</p>
+<ul>
+<li>Square <img src="https://latex.codecogs.com/png.latex?ABFG"> on <img src="https://latex.codecogs.com/png.latex?AB">;</li>
+<li>Square <img src="https://latex.codecogs.com/png.latex?ACKH"> on <img src="https://latex.codecogs.com/png.latex?AC">; and</li>
+<li>Square <img src="https://latex.codecogs.com/png.latex?BDEC"> on <img src="https://latex.codecogs.com/png.latex?BC">.</li>
+</ul>
+<p>Draw a straight line <img src="https://latex.codecogs.com/png.latex?AL"> parallel to <img src="https://latex.codecogs.com/png.latex?BD"> and <img src="https://latex.codecogs.com/png.latex?CE">, intersecting <img src="https://latex.codecogs.com/png.latex?BC"> at <img src="https://latex.codecogs.com/png.latex?M"> and <img src="https://latex.codecogs.com/png.latex?DE"> at <img src="https://latex.codecogs.com/png.latex?L">.</p>
+<p>The square <img src="https://latex.codecogs.com/png.latex?BDEC"> is thereby divided into two rectangles, <img src="https://latex.codecogs.com/png.latex?BDLM"> and <img src="https://latex.codecogs.com/png.latex?MCEL">.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/1-pythagorean-theorem-proof-1.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+</section>
+<section id="congruence-of-triangles-abd-and-fbc" class="level4">
+<h4 class="anchored" data-anchor-id="congruence-of-triangles-abd-and-fbc">(2) Congruence of triangles ABD and FBC</h4>
+<p>Join <img src="https://latex.codecogs.com/png.latex?AD"> and <img src="https://latex.codecogs.com/png.latex?FC">.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/2-pythagorean-theorem-proof-2.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>Since <img src="https://latex.codecogs.com/png.latex?ABFG"> and <img src="https://latex.codecogs.com/png.latex?BDEC"> are squares,</p>
+<p><img src="https://latex.codecogs.com/png.latex?AB%20=%20FB">, <img src="https://latex.codecogs.com/png.latex?BD%20=%20BC"> by definition(<em>Elements</em>, Book I, Definition 22).</p>
+<p>Furthermore, <img src="https://latex.codecogs.com/png.latex?%5Cangle%20DBC%20=%20%5Cangle%20FBA%20=%2090%5E%5Ccirc"> by definition(<em>Elements</em>, Book I, Definition 22).</p>
+<p>Adding <img src="https://latex.codecogs.com/png.latex?%5Cangle%20ABC"> to both angles gives <img src="https://latex.codecogs.com/png.latex?%5Cangle%20ABD%20=%20%5Cangle%20FBC"></p>
+<p>Therefore, by <em>Elements</em>, Book I, Proposition 4 (SAS congruence → 주석(1)),</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctriangle%20ABD%20%5Ccong%20%5Ctriangle%20FBC%0A"></p>
+<p>Consequently, the areas of the two triangles are equal.</p>
+</section>
+<section id="equality-of-the-rectangle-bdlm-and-the-square-abfg" class="level4">
+<h4 class="anchored" data-anchor-id="equality-of-the-rectangle-bdlm-and-the-square-abfg">(3) Equality of the rectangle BDLM and the square ABFG</h4>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/3-pythagorean-theorem-proof-3.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>The rectangle <img src="https://latex.codecogs.com/png.latex?BDLM"> and the triangle <img src="https://latex.codecogs.com/png.latex?ABD"> have the same base <img src="https://latex.codecogs.com/png.latex?BD"> and lie between the same parallel lines <img src="https://latex.codecogs.com/png.latex?BD"> and <img src="https://latex.codecogs.com/png.latex?AL">.</p>
+<p>Therefore, by <em>Elements</em>, Book I, Proposition 41(→ 주석(2.2)), the rectangle <img src="https://latex.codecogs.com/png.latex?BDLM"> is twice the triangle <img src="https://latex.codecogs.com/png.latex?ABD"> in area.</p>
+<p>Similarly, the square <img src="https://latex.codecogs.com/png.latex?ABFG"> and the triangle <img src="https://latex.codecogs.com/png.latex?FBC"> have the same base <img src="https://latex.codecogs.com/png.latex?FB"> and lie between the same parallel lines <img src="https://latex.codecogs.com/png.latex?FB"> and <img src="https://latex.codecogs.com/png.latex?GC">.</p>
+<ul>
+<li><img src="https://latex.codecogs.com/png.latex?C">, <img src="https://latex.codecogs.com/png.latex?A">, and <img src="https://latex.codecogs.com/png.latex?G"> lie on the same straight line, as <img src="https://latex.codecogs.com/png.latex?%5Cangle%20BAC"> and <img src="https://latex.codecogs.com/png.latex?%5Cangle%20BAG"> are both right angles, and their sum is equal to two right angles(<em>Elements</em>, Book I, Proposition 14).</li>
+</ul>
+<p>Therefore, the square <img src="https://latex.codecogs.com/png.latex?ABFG"> is twice the triangle <img src="https://latex.codecogs.com/png.latex?FBC"> in area.</p>
+<p>Since the triangles <img src="https://latex.codecogs.com/png.latex?ABD"> and <img src="https://latex.codecogs.com/png.latex?FBC"> are equal in area, their respective doubles must also be equal.</p>
+<p>Hence, the rectangle <img src="https://latex.codecogs.com/png.latex?BDLM"> is equal in area to the square <img src="https://latex.codecogs.com/png.latex?ABFG">.</p>
+</section>
+<section id="equality-of-the-rectangle-mcel-and-the-square-ackh" class="level4">
+<h4 class="anchored" data-anchor-id="equality-of-the-rectangle-mcel-and-the-square-ackh">(4) Equality of the rectangle MCEL and the square ACKH</h4>
+<p>Similarly, join <img src="https://latex.codecogs.com/png.latex?AE"> and <img src="https://latex.codecogs.com/png.latex?BK">.</p>
+<p>Applying the same argument as in step (2), we can show that the triangles <img src="https://latex.codecogs.com/png.latex?ACE"> and <img src="https://latex.codecogs.com/png.latex?KCB"> are congruent:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctriangle%20ACE%20%5Ccong%20%5Ctriangle%20KCB%0A"></p>
+<p>Applying the same argument as in step (3), we can show that the rectangle <img src="https://latex.codecogs.com/png.latex?MCEL"> is equal in area to the square <img src="https://latex.codecogs.com/png.latex?ACKH">.</p>
+</section>
+<section id="conclusion" class="level4">
+<h4 class="anchored" data-anchor-id="conclusion">(5) Conclusion</h4>
+<p>The square <img src="https://latex.codecogs.com/png.latex?BDEC"> consists of the two rectangles <img src="https://latex.codecogs.com/png.latex?BDLM"> and <img src="https://latex.codecogs.com/png.latex?MCEL">.</p>
+<p>It has been demonstrated that:</p>
+<ul>
+<li>The rectangle <img src="https://latex.codecogs.com/png.latex?BDLM"> is equal in area to the square <img src="https://latex.codecogs.com/png.latex?ABFG">.</li>
+<li>The rectangle <img src="https://latex.codecogs.com/png.latex?MCEL"> is equal in area to the square <img src="https://latex.codecogs.com/png.latex?ACKH">.</li>
+</ul>
+<p>Therefore, the area of the square <img src="https://latex.codecogs.com/png.latex?BDEC"> is equal to the sum of the areas of the squares <img src="https://latex.codecogs.com/png.latex?ABFG"> and <img src="https://latex.codecogs.com/png.latex?ACKH">.</p>
+<p>Since these squares are constructed on <img src="https://latex.codecogs.com/png.latex?BC">, <img src="https://latex.codecogs.com/png.latex?AB">, and <img src="https://latex.codecogs.com/png.latex?AC">, respectively,</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cboxed%7BBC%5E2%20=%20AB%5E2%20+%20AC%5E2%7D%0A"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/4-pythagorean-theorem-proof-4.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>Q.E.D.</p>
+</section>
+</section>
+</section>
+<section id="주석" class="level2">
+<h2 class="anchored" data-anchor-id="주석">2. 주석</h2>
+<p>(1) 《원론》(<em>Elements</em>), Book I, Proposition 4는 SAS 합동을 중첩법(superposition)으로 증명하였으나, 현대에는 이렇게 포개어질 때 기하학적 변형이 이루어지지 않는다는 가정(강체 운동 공리; rigid motion axiom)이 필요하다고 본다. David Hilbert는 <em>Grundlagen der Geometrie</em> (<em>Foundations of Geometry</em>, 1899)에서 SAS 합동을 공리로 삼기도 했다.</p>
+<p>(2) <em>Elements</em>, Book I, Proposition 35는 “같은 밑변을 가지고 같은 평행선 사이에 있는 평행사변형들의 넓이는 같다.”라고 증명. 증명법은 아래와 같다.</p>
+<p>(a) Construction</p>
+<p>Let <img src="https://latex.codecogs.com/png.latex?ABCD"> and <img src="https://latex.codecogs.com/png.latex?EBCF"> be two parallelograms having the same base <img src="https://latex.codecogs.com/png.latex?BC"> and lying between the same parallel lines <img src="https://latex.codecogs.com/png.latex?AF"> and <img src="https://latex.codecogs.com/png.latex?BC">.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/5-elements-1-35-1.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>(b) Congruence of triangles EAB and FDC</p>
+<p>The opposite sides of a parallelogram are equal in length(<em>Elements</em>, Book I, Proposition 34).</p>
+<p>Therefore, <img src="https://latex.codecogs.com/png.latex?AD%20=%20BC"> and <img src="https://latex.codecogs.com/png.latex?EF%20=%20BC">.</p>
+<p>By <em>Elements</em>, Book I, Common Notion 1(“Things which are equal to the same thing are also equal to one another”), we have</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AAD%20=%20EF%0A"></p>
+<p>Since <img src="https://latex.codecogs.com/png.latex?DE"> is common, adding <img src="https://latex.codecogs.com/png.latex?DE"> to both equal lengths gives <img src="https://latex.codecogs.com/png.latex?AD%20+%20DE%20=%20DE%20+%20EF"></p>
+<p>Hence, by <em>Elements</em>, Book I, Common Notion 2(“If equals be added to equals, the wholes are equal”), we have</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AAE%20=%20DF%0A"></p>
+<p>And also, <img src="https://latex.codecogs.com/png.latex?AB%20=%20DC">, as <img src="https://latex.codecogs.com/png.latex?ABCD"> is a parallelogram(<em>Elements</em>, Book I, Proposition 34),</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/6-elements-1-35-2.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>Since <img src="https://latex.codecogs.com/png.latex?AB%20%5Cparallel%20DC">, and <img src="https://latex.codecogs.com/png.latex?AF"> intersects both parallel lines, <img src="https://latex.codecogs.com/png.latex?%5Cangle%20EAB%20=%20%5Cangle%20FDC"> (<em>Elements</em>, Book I, Proposition 29).</p>
+<p>It has already been established that <img src="https://latex.codecogs.com/png.latex?EA%20=%20FD">, <img src="https://latex.codecogs.com/png.latex?AB%20=%20DC"></p>
+<p>Therefore, the two triangles are congruent by SAS, as they have two pairs of equal corresponding sides and equal included angles(<em>Elements</em>, Book I, Proposition 4).</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctriangle%20EAB%20%5Ccong%20%5Ctriangle%20FDC%0A"></p>
+<p>Consequently, triangles <img src="https://latex.codecogs.com/png.latex?EAB"> and <img src="https://latex.codecogs.com/png.latex?FDC"> are equal in area.</p>
+<p>(c) Subtraction of the common triangle DGE and Addition of the common triangle GBC</p>
+<p>Let <img src="https://latex.codecogs.com/png.latex?G"> be the intersection of <img src="https://latex.codecogs.com/png.latex?BE"> and <img src="https://latex.codecogs.com/png.latex?DC">.</p>
+<p>Triangle <img src="https://latex.codecogs.com/png.latex?DGE"> is common to both triangles <img src="https://latex.codecogs.com/png.latex?EAB"> and <img src="https://latex.codecogs.com/png.latex?FDC">.</p>
+<p>By Common Notion 3(“If equals be subtracted from equals, the remainders are equal”), subtracting triangle <img src="https://latex.codecogs.com/png.latex?DGE"> from both triangles, the remaining quadrilateral <img src="https://latex.codecogs.com/png.latex?ABGD"> is equal in area to quadrilateral <img src="https://latex.codecogs.com/png.latex?EGCF">.</p>
+<p>Add triangle <img src="https://latex.codecogs.com/png.latex?GBC"> to each of the equal quadrilaterals <img src="https://latex.codecogs.com/png.latex?ABGD"> and <img src="https://latex.codecogs.com/png.latex?EGCF">.</p>
+<p>By Common Notion 2, if equals are added to equals, the wholes are equal.</p>
+<p>Since quadrilateral <img src="https://latex.codecogs.com/png.latex?ABGD">, together with triangle <img src="https://latex.codecogs.com/png.latex?GBC">, constitutes parallelogram <img src="https://latex.codecogs.com/png.latex?ABCD">, and quadrilateral <img src="https://latex.codecogs.com/png.latex?EGCF">, together with triangle <img src="https://latex.codecogs.com/png.latex?GBC">, constitutes parallelogram <img src="https://latex.codecogs.com/png.latex?EBCF">, the two parallelograms are equal in area.</p>
+<p>Therefore, parallelograms having the same base and lying between the same parallel lines are equal in area.</p>
+<p>Q.E.D.</p>
+<p>(2.1) <em>Elements</em>, Book I, Proposition 35(주석(2))와 평행사변형에 대각선을 그어 두 삼각형으로 나누면 각 삼각형은 평행사변형의 넒이의 1/2이란 사실(<em>Elements</em>, Book I, Proposition 34)로부터 “같은 밑변을 가지고 같은 평행선 사이에 있는 삼각형들의 넓이는 같다.”라는 명제를 증명할 수 있다(<em>Elements</em>, Book I, Proposition 37).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/7-elements-prop-37.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>(2.2) <em>Elements</em>, Book I, Proposition 37(주석(2.1))과 평행사변형에 대각선을 그어 두 삼각형으로 나누면 각 삼각형은 평행사변형의 넒이의 1/2이란 사실(<em>Elements</em>, Book I, Proposition 34)로부터 “삼각형과 평행사변형이 같은 밑변을 공유하면, 평행사변형의 넓이는 그 삼각형의 넓이의 2배”라는 명제를 증명할 수 있다(<em>Elements</em>, Book I, Proposition 41).</p>
+<p>(3) 본 글이 편의상 피타고라스(Pythagoras, c.570-490 BCE)의 시대인 기원전 6세기경으로 분류되어 있으나, 기원전 1800년경의 것으로 추정되는 바빌로니아의 점토판(Plimpton 322)에 피타고라스 정리를 충족하는 3가지 숫자들이 기록되어 있는 것이 발견되어 피타고라스의 정리 자체는 훨씬 오래 전부터 기원한다.</p>
+<p>(4) 중국에서는 피타고라스의 정리를 “구고정리(勾股定理)”라고 불렀고, 구고 관계를 기록한 현존하는 문헌 중 가장 오래된 것은 《주비산경(周髀算經)》(c.&nbsp;1st century BCE).</p>
+<p>(4.1) 직각삼각형의 직각을 이루는 짧은 변은 구(勾), 긴 변은 고(股), 빗변은 현(弦)이라고 불렀다.</p>
+<p>(4.2) 조상(趙爽)은 《주비산경》의 주석서인 《주비산경주(周髀算經注)》(c.&nbsp;3rd century CE)에서 구고현도(勾股弦圖)로 증명하였다. 증명법은 아래와 같다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/9-chineses-proof.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>(a) 정사각형의 구축</p>
+<p>합동인 직각삼각형 네 개를 배치하여, 빗변 <img src="https://latex.codecogs.com/png.latex?c">를 한 변으로 하는 정사각형을 구성한다.</p>
+<p>붉은색 삼각형의 면적을 주실(朱實)이라고 하고, 중앙의 노란색 정사각형의 면적을 중황실(中黃實)이라 한다.</p>
+<p>(b) 주실(朱實)의 면적</p>
+<p>구와 고를 서로 곱하면 붉은색 삼각형 두 개의 면적(朱實二)이 되고, 이를 두 배 하면 붉은색 삼각형 네 개의 면적(朱實四)이 된다.</p>
+<p>네 직각삼각형의 면적은 <img src="https://latex.codecogs.com/png.latex?2ab">이다.</p>
+<p>(c) 중황실(中黃實)의 면적</p>
+<p>중앙 정사각형의 한 변의 길이는 구와 고의 차(勾股之差), 즉 <img src="https://latex.codecogs.com/png.latex?b-a">이다.</p>
+<p>따라서 중황실(中黃實)의 면적은 <img src="https://latex.codecogs.com/png.latex?(b-a)%5E2">이다.</p>
+<p>(d) 현실(弦實)의 면적</p>
+<p>전체 정사각형의 면적은 현실(弦實)이라고 한다. 현실은 주실 네 개와 중황실 하나로 이루어진다.</p>
+<p>주실의 면적과 중황실의 면적을 합하면 <img src="https://latex.codecogs.com/png.latex?c%5E2=2ab+(b-a)%5E2">이다.</p>
+<p>따라서 <img src="https://latex.codecogs.com/png.latex?c%5E2=a%5E2+b%5E2"></p>
+<p>Q.E.D.</p>
+<p>(5) 피타고라스는 사모스섬에서 태어나 기원전 6세기경에 크로톤(Croton, 현재의 이탈리아 남부)으로 이주하여 피타고라스 학파(Pythagorean school)를 만든 것으로 알려져 있다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/8-pythagorean-school.png" class="img-fluid figure-img"></p>
+<figcaption>The Pythagorean School at Croton, c.530 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
+</figure>
+</div>
+<p>(6) 피타고라스(Pythagoras, c.570-490 BCE)와 공자(孔子, c.551-479 BCE)는 거의 동시대 인물로, 노나라(魯國)에서 태어나 약 55세에 노나라를 떠나 제후국들을 유랑하다(주유열국; 周遊列國) 말년에 노나라로 돌아와 제자 교육에 전념한 것으로 알려져 있다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/10-confucius.png" class="img-fluid figure-img"></p>
+<figcaption>곡부(曲阜), 노나라(魯國) 수도, c.483 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
+</figure>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>BCE</category>
+  <category>Mathematics</category>
+  <category>Geometry</category>
+  <guid>https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/</guid>
+  <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+  <media:content url="https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/8-pythagorean-school.png" medium="image" type="image/png" height="81" width="144"/>
+</item>
 <item>
   <title>Thales’s Theorem</title>
   <link>https://gzoro91.github.io/posts/01-BCE/001-Thales-Theorem/</link>
@@ -84,15 +277,18 @@
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="https://gzoro91.github.io/posts/01-BCE/001-Thales-Theorem/6-miletos-street.png" class="img-fluid figure-img"></p>
-<figcaption>c.500 BCE Miletus. <em>ChatGPT 생성 이미지</em></figcaption>
+<figcaption>Miletus, c.600 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
 </figure>
 </div>
 <p>(7) 기원전 6세기경, 중국은 춘추시대(春秋時代, 770-476 BCE)에 해당하였다.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://gzoro91.github.io/posts/01-BCE/001-Thales-Theorem/7-linzi-550bc.png" class="img-fluid figure-img"></p>
-<figcaption>c.500 BCE 임치(臨淄, 제나라 수도). <em>ChatGPT 생성 이미지</em></figcaption>
+<p><img src="https://gzoro91.github.io/posts/01-BCE/001-Thales-Theorem/7-linzi-600bc.png" class="img-fluid figure-img"></p>
+<figcaption>임치(臨淄, 제나라(齊國) 수도), c.600 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
 </figure>
+</div>
+<div style="text-align: center; font-size: 0.85em; color: gray;">
+<p>제나라(齊國)는 기원전 11세기경 주 무왕이 강상(姜尙, 주나라 문왕이 “우리 선조 태공께서 오랫동안 기다리던 인재”라는 뜻으로 부른 ’태공망(太公望)’을 따 강태공이라고도 알려져 있다)을 제후로 봉하면서 성립하였으며, 기원전 7세기에는 제환공(齊桓公)이 춘추오패(春秋五霸)의 첫 번째 패자로 등장하였다.</p>
 </div>
 <p>(7.1) 공자(孔子)는 기원전 551년경 출생했다고 한다.</p>
 
@@ -127,8 +323,12 @@
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">ca. 6th c.&nbsp;BCE</td>
+<td style="text-align: left;">ca. 7-6th c.&nbsp;BCE</td>
 <td style="text-align: left;"><a href="../../posts/01-BCE/001-Thales-Theorem/index.html">Thales’s Theorem</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ca. 6th c.&nbsp;BCE</td>
+<td style="text-align: left;"><a href="../../posts/01-BCE/002-Pythagorean-Theorem/index.html">Pythagorean Theorem</a></td>
 </tr>
 </tbody>
 </table>
@@ -138,7 +338,7 @@
 
  ]]></description>
   <guid>https://gzoro91.github.io/posts/00-Index/</guid>
-  <pubDate>Wed, 30 Dec 2026 09:45:51 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 15:09:41 GMT</pubDate>
 </item>
 </channel>
 </rss>

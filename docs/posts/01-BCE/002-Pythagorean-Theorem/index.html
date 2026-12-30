@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-30">
+
+<title>Pythagorean Theorem – Path of Reason</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Path of Reason</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../posts/00-Index/index.html"> 
+<span class="menu-text">Index</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Pythagorean Theorem</h1>
+                                <div class="quarto-categories">
+                <div class="quarto-category">BCE</div>
+                <div class="quarto-category">Mathematics</div>
+                <div class="quarto-category">Geometry</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 30, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#pythagorean-theorem피타고라스의-정리" id="toc-pythagorean-theorem피타고라스의-정리" class="nav-link active" data-scroll-target="#pythagorean-theorem피타고라스의-정리">1. Pythagorean Theorem(피타고라스의 정리)</a>
+  <ul class="collapse">
+  <li><a href="#가.-statement" id="toc-가.-statement" class="nav-link" data-scroll-target="#가.-statement">가. Statement</a></li>
+  <li><a href="#나.-proof" id="toc-나.-proof" class="nav-link" data-scroll-target="#나.-proof">나. Proof</a></li>
+  </ul></li>
+  <li><a href="#주석" id="toc-주석" class="nav-link" data-scroll-target="#주석">2. 주석</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+<section id="pythagorean-theorem피타고라스의-정리" class="level2">
+<h2 class="anchored" data-anchor-id="pythagorean-theorem피타고라스의-정리">1. Pythagorean Theorem(피타고라스의 정리)</h2>
+<section id="가.-statement" class="level3">
+<h3 class="anchored" data-anchor-id="가.-statement">가. Statement</h3>
+<p>In a right-angled triangle, the area of the square constructed on the hypotenuse is equal to the sum of the areas of the squares constructed on the other two sides.</p>
+<p>Let <span class="math inline">\(ABC\)</span> be a right-angled triangle, where <span class="math inline">\(\angle BAC = 90^\circ\)</span>.</p>
+<p>Then,</p>
+<p><span class="math display">\[
+BC^2 = AB^2 + AC^2
+\]</span></p>
+</section>
+<section id="나.-proof" class="level3">
+<h3 class="anchored" data-anchor-id="나.-proof">나. Proof</h3>
+<p>피타고라스의 정리를 증명하는 방법은 많으나(Elisha Scott Loomis는 1940년 <em>The Pythagorean Proposition</em>에서 370가지의 증명을 모았다고 밝혔다), 여기서는 유클리드의 《원론》(<em>Elements</em>)에서 제시한 증명인 풍차 증명(“The windmill proof”)을 사용하였다(<em>Elements</em>, Book I, Proposition 47).</p>
+<section id="construction" class="level4">
+<h4 class="anchored" data-anchor-id="construction">(1) Construction</h4>
+<p>Let <span class="math inline">\(ABC\)</span> be a right-angled triangle, having the right angle at <span class="math inline">\(A\)</span>.</p>
+<p>Construct(by Euclid’s <em>Elements</em>, Book I, Proposition 46):</p>
+<ul>
+<li>Square <span class="math inline">\(ABFG\)</span> on <span class="math inline">\(AB\)</span>;</li>
+<li>Square <span class="math inline">\(ACKH\)</span> on <span class="math inline">\(AC\)</span>; and</li>
+<li>Square <span class="math inline">\(BDEC\)</span> on <span class="math inline">\(BC\)</span>.</li>
+</ul>
+<p>Draw a straight line <span class="math inline">\(AL\)</span> parallel to <span class="math inline">\(BD\)</span> and <span class="math inline">\(CE\)</span>, intersecting <span class="math inline">\(BC\)</span> at <span class="math inline">\(M\)</span> and <span class="math inline">\(DE\)</span> at <span class="math inline">\(L\)</span>.</p>
+<p>The square <span class="math inline">\(BDEC\)</span> is thereby divided into two rectangles, <span class="math inline">\(BDLM\)</span> and <span class="math inline">\(MCEL\)</span>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="1-pythagorean-theorem-proof-1.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+</section>
+<section id="congruence-of-triangles-abd-and-fbc" class="level4">
+<h4 class="anchored" data-anchor-id="congruence-of-triangles-abd-and-fbc">(2) Congruence of triangles ABD and FBC</h4>
+<p>Join <span class="math inline">\(AD\)</span> and <span class="math inline">\(FC\)</span>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="2-pythagorean-theorem-proof-2.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>Since <span class="math inline">\(ABFG\)</span> and <span class="math inline">\(BDEC\)</span> are squares,</p>
+<p><span class="math inline">\(AB = FB\)</span>, <span class="math inline">\(BD = BC\)</span> by definition(<em>Elements</em>, Book I, Definition 22).</p>
+<p>Furthermore, <span class="math inline">\(\angle DBC = \angle FBA = 90^\circ\)</span> by definition(<em>Elements</em>, Book I, Definition 22).</p>
+<p>Adding <span class="math inline">\(\angle ABC\)</span> to both angles gives <span class="math inline">\(\angle ABD = \angle FBC\)</span></p>
+<p>Therefore, by <em>Elements</em>, Book I, Proposition 4 (SAS congruence → 주석(1)),</p>
+<p><span class="math display">\[
+\triangle ABD \cong \triangle FBC
+\]</span></p>
+<p>Consequently, the areas of the two triangles are equal.</p>
+</section>
+<section id="equality-of-the-rectangle-bdlm-and-the-square-abfg" class="level4">
+<h4 class="anchored" data-anchor-id="equality-of-the-rectangle-bdlm-and-the-square-abfg">(3) Equality of the rectangle BDLM and the square ABFG</h4>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="3-pythagorean-theorem-proof-3.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>The rectangle <span class="math inline">\(BDLM\)</span> and the triangle <span class="math inline">\(ABD\)</span> have the same base <span class="math inline">\(BD\)</span> and lie between the same parallel lines <span class="math inline">\(BD\)</span> and <span class="math inline">\(AL\)</span>.</p>
+<p>Therefore, by <em>Elements</em>, Book I, Proposition 41(→ 주석(2.2)), the rectangle <span class="math inline">\(BDLM\)</span> is twice the triangle <span class="math inline">\(ABD\)</span> in area.</p>
+<p>Similarly, the square <span class="math inline">\(ABFG\)</span> and the triangle <span class="math inline">\(FBC\)</span> have the same base <span class="math inline">\(FB\)</span> and lie between the same parallel lines <span class="math inline">\(FB\)</span> and <span class="math inline">\(GC\)</span>.</p>
+<ul>
+<li><span class="math inline">\(C\)</span>, <span class="math inline">\(A\)</span>, and <span class="math inline">\(G\)</span> lie on the same straight line, as <span class="math inline">\(\angle BAC\)</span> and <span class="math inline">\(\angle BAG\)</span> are both right angles, and their sum is equal to two right angles(<em>Elements</em>, Book I, Proposition 14).</li>
+</ul>
+<p>Therefore, the square <span class="math inline">\(ABFG\)</span> is twice the triangle <span class="math inline">\(FBC\)</span> in area.</p>
+<p>Since the triangles <span class="math inline">\(ABD\)</span> and <span class="math inline">\(FBC\)</span> are equal in area, their respective doubles must also be equal.</p>
+<p>Hence, the rectangle <span class="math inline">\(BDLM\)</span> is equal in area to the square <span class="math inline">\(ABFG\)</span>.</p>
+</section>
+<section id="equality-of-the-rectangle-mcel-and-the-square-ackh" class="level4">
+<h4 class="anchored" data-anchor-id="equality-of-the-rectangle-mcel-and-the-square-ackh">(4) Equality of the rectangle MCEL and the square ACKH</h4>
+<p>Similarly, join <span class="math inline">\(AE\)</span> and <span class="math inline">\(BK\)</span>.</p>
+<p>Applying the same argument as in step (2), we can show that the triangles <span class="math inline">\(ACE\)</span> and <span class="math inline">\(KCB\)</span> are congruent:</p>
+<p><span class="math display">\[
+\triangle ACE \cong \triangle KCB
+\]</span></p>
+<p>Applying the same argument as in step (3), we can show that the rectangle <span class="math inline">\(MCEL\)</span> is equal in area to the square <span class="math inline">\(ACKH\)</span>.</p>
+</section>
+<section id="conclusion" class="level4">
+<h4 class="anchored" data-anchor-id="conclusion">(5) Conclusion</h4>
+<p>The square <span class="math inline">\(BDEC\)</span> consists of the two rectangles <span class="math inline">\(BDLM\)</span> and <span class="math inline">\(MCEL\)</span>.</p>
+<p>It has been demonstrated that:</p>
+<ul>
+<li>The rectangle <span class="math inline">\(BDLM\)</span> is equal in area to the square <span class="math inline">\(ABFG\)</span>.</li>
+<li>The rectangle <span class="math inline">\(MCEL\)</span> is equal in area to the square <span class="math inline">\(ACKH\)</span>.</li>
+</ul>
+<p>Therefore, the area of the square <span class="math inline">\(BDEC\)</span> is equal to the sum of the areas of the squares <span class="math inline">\(ABFG\)</span> and <span class="math inline">\(ACKH\)</span>.</p>
+<p>Since these squares are constructed on <span class="math inline">\(BC\)</span>, <span class="math inline">\(AB\)</span>, and <span class="math inline">\(AC\)</span>, respectively,</p>
+<p><span class="math display">\[
+\boxed{BC^2 = AB^2 + AC^2}
+\]</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="4-pythagorean-theorem-proof-4.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>Q.E.D.</p>
+</section>
+</section>
+</section>
+<section id="주석" class="level2">
+<h2 class="anchored" data-anchor-id="주석">2. 주석</h2>
+<p>(1) 《원론》(<em>Elements</em>), Book I, Proposition 4는 SAS 합동을 중첩법(superposition)으로 증명하였으나, 현대에는 이렇게 포개어질 때 기하학적 변형이 이루어지지 않는다는 가정(강체 운동 공리; rigid motion axiom)이 필요하다고 본다. David Hilbert는 <em>Grundlagen der Geometrie</em> (<em>Foundations of Geometry</em>, 1899)에서 SAS 합동을 공리로 삼기도 했다.</p>
+<p>(2) <em>Elements</em>, Book I, Proposition 35는 “같은 밑변을 가지고 같은 평행선 사이에 있는 평행사변형들의 넓이는 같다.”라고 증명. 증명법은 아래와 같다.</p>
+<p>(a) Construction</p>
+<p>Let <span class="math inline">\(ABCD\)</span> and <span class="math inline">\(EBCF\)</span> be two parallelograms having the same base <span class="math inline">\(BC\)</span> and lying between the same parallel lines <span class="math inline">\(AF\)</span> and <span class="math inline">\(BC\)</span>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="5-elements-1-35-1.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>(b) Congruence of triangles EAB and FDC</p>
+<p>The opposite sides of a parallelogram are equal in length(<em>Elements</em>, Book I, Proposition 34).</p>
+<p>Therefore, <span class="math inline">\(AD = BC\)</span> and <span class="math inline">\(EF = BC\)</span>.</p>
+<p>By <em>Elements</em>, Book I, Common Notion 1(“Things which are equal to the same thing are also equal to one another”), we have</p>
+<p><span class="math display">\[
+AD = EF
+\]</span></p>
+<p>Since <span class="math inline">\(DE\)</span> is common, adding <span class="math inline">\(DE\)</span> to both equal lengths gives <span class="math inline">\(AD + DE = DE + EF\)</span></p>
+<p>Hence, by <em>Elements</em>, Book I, Common Notion 2(“If equals be added to equals, the wholes are equal”), we have</p>
+<p><span class="math display">\[
+AE = DF
+\]</span></p>
+<p>And also, <span class="math inline">\(AB = DC\)</span>, as <span class="math inline">\(ABCD\)</span> is a parallelogram(<em>Elements</em>, Book I, Proposition 34),</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="6-elements-1-35-2.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>Since <span class="math inline">\(AB \parallel DC\)</span>, and <span class="math inline">\(AF\)</span> intersects both parallel lines, <span class="math inline">\(\angle EAB = \angle FDC\)</span> (<em>Elements</em>, Book I, Proposition 29).</p>
+<p>It has already been established that <span class="math inline">\(EA = FD\)</span>, <span class="math inline">\(AB = DC\)</span></p>
+<p>Therefore, the two triangles are congruent by SAS, as they have two pairs of equal corresponding sides and equal included angles(<em>Elements</em>, Book I, Proposition 4).</p>
+<p><span class="math display">\[
+\triangle EAB \cong \triangle FDC
+\]</span></p>
+<p>Consequently, triangles <span class="math inline">\(EAB\)</span> and <span class="math inline">\(FDC\)</span> are equal in area.</p>
+<p>(c) Subtraction of the common triangle DGE and Addition of the common triangle GBC</p>
+<p>Let <span class="math inline">\(G\)</span> be the intersection of <span class="math inline">\(BE\)</span> and <span class="math inline">\(DC\)</span>.</p>
+<p>Triangle <span class="math inline">\(DGE\)</span> is common to both triangles <span class="math inline">\(EAB\)</span> and <span class="math inline">\(FDC\)</span>.</p>
+<p>By Common Notion 3(“If equals be subtracted from equals, the remainders are equal”), subtracting triangle <span class="math inline">\(DGE\)</span> from both triangles, the remaining quadrilateral <span class="math inline">\(ABGD\)</span> is equal in area to quadrilateral <span class="math inline">\(EGCF\)</span>.</p>
+<p>Add triangle <span class="math inline">\(GBC\)</span> to each of the equal quadrilaterals <span class="math inline">\(ABGD\)</span> and <span class="math inline">\(EGCF\)</span>.</p>
+<p>By Common Notion 2, if equals are added to equals, the wholes are equal.</p>
+<p>Since quadrilateral <span class="math inline">\(ABGD\)</span>, together with triangle <span class="math inline">\(GBC\)</span>, constitutes parallelogram <span class="math inline">\(ABCD\)</span>, and quadrilateral <span class="math inline">\(EGCF\)</span>, together with triangle <span class="math inline">\(GBC\)</span>, constitutes parallelogram <span class="math inline">\(EBCF\)</span>, the two parallelograms are equal in area.</p>
+<p>Therefore, parallelograms having the same base and lying between the same parallel lines are equal in area.</p>
+<p>Q.E.D.</p>
+<p>(2.1) <em>Elements</em>, Book I, Proposition 35(주석(2))와 평행사변형에 대각선을 그어 두 삼각형으로 나누면 각 삼각형은 평행사변형의 넒이의 1/2이란 사실(<em>Elements</em>, Book I, Proposition 34)로부터 “같은 밑변을 가지고 같은 평행선 사이에 있는 삼각형들의 넓이는 같다.”라는 명제를 증명할 수 있다(<em>Elements</em>, Book I, Proposition 37).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="7-elements-prop-37.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>(2.2) <em>Elements</em>, Book I, Proposition 37(주석(2.1))과 평행사변형에 대각선을 그어 두 삼각형으로 나누면 각 삼각형은 평행사변형의 넒이의 1/2이란 사실(<em>Elements</em>, Book I, Proposition 34)로부터 “삼각형과 평행사변형이 같은 밑변을 공유하면, 평행사변형의 넓이는 그 삼각형의 넓이의 2배”라는 명제를 증명할 수 있다(<em>Elements</em>, Book I, Proposition 41).</p>
+<p>(3) 본 글이 편의상 피타고라스(Pythagoras, c.570-490 BCE)의 시대인 기원전 6세기경으로 분류되어 있으나, 기원전 1800년경의 것으로 추정되는 바빌로니아의 점토판(Plimpton 322)에 피타고라스 정리를 충족하는 3가지 숫자들이 기록되어 있는 것이 발견되어 피타고라스의 정리 자체는 훨씬 오래 전부터 기원한다.</p>
+<p>(4) 중국에서는 피타고라스의 정리를 “구고정리(勾股定理)”라고 불렀고, 구고 관계를 기록한 현존하는 문헌 중 가장 오래된 것은 《주비산경(周髀算經)》(c.&nbsp;1st century BCE).</p>
+<p>(4.1) 직각삼각형의 직각을 이루는 짧은 변은 구(勾), 긴 변은 고(股), 빗변은 현(弦)이라고 불렀다.</p>
+<p>(4.2) 조상(趙爽)은 《주비산경》의 주석서인 《주비산경주(周髀算經注)》(c.&nbsp;3rd century CE)에서 구고현도(勾股弦圖)로 증명하였다. 증명법은 아래와 같다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="9-chineses-proof.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<p>(a) 정사각형의 구축</p>
+<p>합동인 직각삼각형 네 개를 배치하여, 빗변 <span class="math inline">\(c\)</span>를 한 변으로 하는 정사각형을 구성한다.</p>
+<p>붉은색 삼각형의 면적을 주실(朱實)이라고 하고, 중앙의 노란색 정사각형의 면적을 중황실(中黃實)이라 한다.</p>
+<p>(b) 주실(朱實)의 면적</p>
+<p>구와 고를 서로 곱하면 붉은색 삼각형 두 개의 면적(朱實二)이 되고, 이를 두 배 하면 붉은색 삼각형 네 개의 면적(朱實四)이 된다.</p>
+<p>네 직각삼각형의 면적은 <span class="math inline">\(2ab\)</span>이다.</p>
+<p>(c) 중황실(中黃實)의 면적</p>
+<p>중앙 정사각형의 한 변의 길이는 구와 고의 차(勾股之差), 즉 <span class="math inline">\(b-a\)</span>이다.</p>
+<p>따라서 중황실(中黃實)의 면적은 <span class="math inline">\((b-a)^2\)</span>이다.</p>
+<p>(d) 현실(弦實)의 면적</p>
+<p>전체 정사각형의 면적은 현실(弦實)이라고 한다. 현실은 주실 네 개와 중황실 하나로 이루어진다.</p>
+<p>주실의 면적과 중황실의 면적을 합하면 <span class="math inline">\(c^2=2ab+(b-a)^2\)</span>이다.</p>
+<p>따라서 <span class="math inline">\(c^2=a^2+b^2\)</span></p>
+<p>Q.E.D.</p>
+<p>(5) 피타고라스는 사모스섬에서 태어나 기원전 6세기경에 크로톤(Croton, 현재의 이탈리아 남부)으로 이주하여 피타고라스 학파(Pythagorean school)를 만든 것으로 알려져 있다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="8-pythagorean-school.png" class="img-fluid figure-img"></p>
+<figcaption>The Pythagorean School at Croton, c.530 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
+</figure>
+</div>
+<p>(6) 피타고라스(Pythagoras, c.570-490 BCE)와 공자(孔子, c.551-479 BCE)는 거의 동시대 인물로, 노나라(魯國)에서 태어나 약 55세에 노나라를 떠나 제후국들을 유랑하다(주유열국; 周遊列國) 말년에 노나라로 돌아와 제자 교육에 전념한 것으로 알려져 있다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="10-confucius.png" class="img-fluid figure-img"></p>
+<figcaption>곡부(曲阜), 노나라(魯國) 수도, c.483 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
+</figure>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/gzoro91\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
