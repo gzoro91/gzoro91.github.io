@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>
-    <lastmod>2026-12-28T06:46:17.598Z</lastmod>
+    <loc>https://gzoro91.github.io/posts/00-Index/index.html</loc>
+    <lastmod>2026-12-29T22:56:04.014Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/index.html</loc>
-    <lastmod>2026-12-28T07:43:23.873Z</lastmod>
+    <loc>https://gzoro91.github.io/about.html</loc>
+    <lastmod>2026-12-29T23:55:16.752Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/about.html</loc>
-    <lastmod>2026-12-28T06:46:17.614Z</lastmod>
+    <loc>https://gzoro91.github.io/index.html</loc>
+    <lastmod>2026-12-29T23:53:30.530Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
-    <lastmod>2026-12-28T06:46:17.606Z</lastmod>
+    <loc>https://gzoro91.github.io/posts/01-BCE/001-Thales-Theorem/index.html</loc>
+    <lastmod>2026-12-29T22:56:32.943Z</lastmod>
   </url>
 </urlset>

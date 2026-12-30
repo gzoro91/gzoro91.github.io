@@ -2,8 +2,8 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/post-with-code/index.html",
-      "/posts/welcome/index.html"
+      "/posts/00-Index/index.html",
+      "/posts/01-BCE/001-Thales-Theorem/index.html"
     ]
   }
 ]

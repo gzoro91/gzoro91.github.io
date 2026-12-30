@@ -1,0 +1,9 @@
+---
+title: "Index"
+draft: false
+toc: true
+---
+
+## BCE
+
+-[Thales's Theorem](../01-BCE/001-Thales-Theorem/index.qmd)

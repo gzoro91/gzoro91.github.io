@@ -3,22 +3,27 @@ project:
   output-dir: docs
 
 website:
-  description: "A blog built with Quarto"
-  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
-  title: "blog"
+  title: "Path of Reason"
+  description: "A pursuit of understanding for its own sake"
+  site-url: https://gzoro91.github.io
+  search: true
   navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: posts/00-Index/index.qmd
+        text: Index
     right:
       - about.qmd
-      - icon: github
-        href: https://github.com/
-      - icon: bluesky
-        href: https://bsky.app/
 format:
   html:
     theme:
       - cosmo
       - brand
     css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: false
 
 
 
