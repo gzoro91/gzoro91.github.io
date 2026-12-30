@@ -5,6 +5,7 @@ date: 2026-12-30
 categories: [BCE, Mathematics, Geometry]
 image: 8-pythagorean-school.png
 draft: false
+title-block-style: default
 ---
 
 ## 1. Pythagorean Theorem(피타고라스의 정리)
