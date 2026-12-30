@@ -6,4 +6,6 @@ toc: true
 
 ## BCE
 
--ca. 6th c. BCE [Thales's Theorem](../01-BCE/001-Thales-Theorem/index.qmd)
+| Period | Topic |
+|:---|:---|
+| ca. 6th c. BCE | [Thales's Theorem](../01-BCE/001-Thales-Theorem/index.qmd) |
