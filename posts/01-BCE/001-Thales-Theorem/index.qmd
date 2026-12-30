@@ -5,6 +5,7 @@ date-modified: 2026-12-30
 categories: [BCE, Mathematics, Geometry]
 image: 6-miletos-street.png
 draft: false
+title-block-style: default
 ---
 
 ## 1. Thales's Theorem(탈레스의 정리)
