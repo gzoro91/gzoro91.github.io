@@ -90,12 +90,12 @@ $$
 
 \(6) 기원전 6세기경 밀레토스(Miletus)는 소아시아의 번성한 이오니아계(Ionian) 항구 도시였다.
 
-![Source: [Maps of Turkey – Miletus Bay Silting Evolution Map](https://www.mapsof.net/turkey/miletus-bay-silting-evolution-map)](5-miletus.jpg){width=70% fig-align="center"}
+![Source: [Maps of Turkey – Miletus Bay Silting Evolution Map](https://www.mapsof.net/turkey/miletus-bay-silting-evolution-map)](5-miletus.jpg){fig-align="center"}
 
-![c.500 BCE Miletus. *ChatGPT 생성 이미지*](6-miletos-street.png){width=70% fig-align="center"}
+![c.500 BCE Miletus. *ChatGPT 생성 이미지*](6-miletos-street.png){fig-align="center"}
 
 \(7) 기원전 6세기경, 중국은 춘추시대(春秋時代, 770-476 BCE)에 해당하였다.
 
-![c.500 BCE 임치(臨淄, 제나라 수도). *ChatGPT 생성 이미지*](7-linzi-550bc.png){width=70% fig-align="center"}
+![c.500 BCE 임치(臨淄, 제나라 수도). *ChatGPT 생성 이미지*](7-linzi-550bc.png){fig-align="center"}
 
 \(7.1) 공자(孔子)는 기원전 551년경 출생했다고 한다.
