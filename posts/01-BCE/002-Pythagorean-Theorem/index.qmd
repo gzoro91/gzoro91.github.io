@@ -1,7 +1,7 @@
 ---
 title: "Pythagorean Theorem"
 date: 2026-12-30
-#date-modified:
+date-modified: 2027-1-1
 categories: [BCE, Mathematics, Geometry]
 image: 8-pythagorean-school.png
 draft: false
@@ -185,15 +185,15 @@ Q.E.D.
 
 ![](7-elements-prop-37.svg){width=70% fig-align="center"}
 
-\(2.2) *Elements*, Book I, Proposition 37(주석(2.1))과 평행사변형에 대각선을 그어 두 삼각형으로 나누면 각 삼각형은 평행사변형의 넒이의 1/2이란 사실(*Elements*, Book I, Proposition 34)로부터 "삼각형과 평행사변형이 같은 밑변을 공유하면, 평행사변형의 넓이는 그 삼각형의 넓이의 2배"라는 명제를 증명할 수 있다(*Elements*, Book I, Proposition 41).
+\(2.2) *Elements*, Book I, Proposition 37(주석(2.1))과 평행사변형에 대각선을 그어 두 삼각형으로 나누면 각 삼각형은 평행사변형의 넒이의 1/2이란 사실(*Elements*, Book I, Proposition 34)로부터 "같은 평행선 사이에 있는 삼각형과 평행사변형이 같은 밑변을 공유하면, 평행사변형의 넓이는 그 삼각형의 넓이의 2배"라는 명제를 증명할 수 있다(*Elements*, Book I, Proposition 41).
 
-\(3) 본 글이 편의상 피타고라스(Pythagoras, c.570-490 BCE)의 시대인 기원전 6세기경으로 분류되어 있으나, 기원전 1800년경의 것으로 추정되는 바빌로니아의 점토판(Plimpton 322)에 피타고라스 정리를 충족하는 3가지 숫자들이 기록되어 있는 것이 발견되어 피타고라스의 정리 자체는 훨씬 오래 전부터 기원한다.
+\(3) 본 글이 편의상 피타고라스(Pythagoras, c.570-490 BCE)의 시대인 기원전 6세기경으로 분류되어 있으나, 기원전 1800년경의 것으로 추정되는 바빌로니아의 점토판(Plimpton 322)에 피타고라스 정리를 충족하는 3가지 숫자들이 기록되어 있는 것이 발견되는 등 피타고라스의 정리 자체는 훨씬 오래 전부터 기원한다고 추정되고 있다.
 
 \(4) 중국에서는 피타고라스의 정리를 "구고정리(勾股定理)"라고 불렀고, 구고 관계를 기록한 현존하는 문헌 중 가장 오래된 것은 《주비산경(周髀算經)》(c. 1st century BCE).
 
 \(4.1) 직각삼각형의 직각을 이루는 짧은 변은 구(勾), 긴 변은 고(股), 빗변은 현(弦)이라고 불렀다.
 
-\(4.2) 조상(趙爽)은 《주비산경》의 주석서인 《주비산경주(周髀算經注)》(c. 3rd century CE)에서 구고현도(勾股弦圖)로 증명하였다. 증명법은 아래와 같다.
+\(4.2) 조상(趙爽)은 《주비산경》의 주석서인 《주비산경주(周髀算經注)》(c. 3rd century CE)에서 구고정리를 구고현도(勾股弦圖)로 증명하였다. 증명법은 아래와 같다.
 
 ![](9-chineses-proof.svg){width=70% fig-align="center"}
 

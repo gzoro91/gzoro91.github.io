@@ -1,7 +1,7 @@
 ---
 title: "Thales's Theorem"
 date: 2026-12-29
-date-modified: 2026-12-31
+date-modified: 2027-1-1
 categories: [BCE, Mathematics, Geometry]
 image: 6-miletos-street.png
 draft: false
@@ -58,7 +58,7 @@ Q.E.D.
 
 ## 2. 주석
 
-\(1) 원을 $360^\circ$, 직선을 $180^\circ$로 표시하는 것은 고대 바빌로니아(Babylonian)에서 유래했다고 하는데, 이것이 그리스에 전해진 것은 기원전 2세기 무렵이라고 한다. 밀레토스의 탈레스(Thales of Miletus, c.624-546BCE)는 그 이전의 인물이므로 위 정리가 육십분법(degree system)으로 발견된 것은 아니다.
+\(1) 원을 $360^\circ$, 직선을 $180^\circ$로 표시하는 것은 고대 바빌로니아(Babylonia)에서 유래했다고 하는데, 이것이 그리스에 전해진 것은 기원전 2세기 무렵이라고 한다. 밀레토스의 탈레스(Thales of Miletus, c.624-546BCE)는 그 이전의 인물이므로 위 정리가 육십분법(degree system)으로 발견된 것은 아니다.
 
 \(2) 유클리드의 《원론》(*Elements*), Book I, Definition 10은 직선을 같은 각으로 나눈 것을 직각(right angle)이라고 정의.
 
@@ -89,7 +89,7 @@ $$
 
 \(4) *Elements*, Book I, Proposition 5는 두 변의 길이가 같은 이등변삼각형에서 두 밑각(base angles)의 크기가 같음을 SAS 합동으로 증명("**Pons Asinorum**(Bridge of Asses)"). *Elements*에서는 초기의 소수 명제(propositions)만으로 위 명제를 증명하기 위하여 다소 복잡한 SAS 합동 증명을 사용하였으나, 이등변삼각형의 꼭지각을 이등분한 뒤, SAS 합동을 적용하여 간단히 증명 가능.
 
-\(5) Diogenes Laertius의 *Lives of Eminent Philosophers*에서 Pamphila of Epidaurus가 탈레스(Thales)가 원에 직각삼각형을 내접시킨 최초의 인물이라고 적는다. 다만, Diogenes Laertius는 같은 대목에서 피타고라스(Pythagoras)를 관련 인물로 언급하는 주장(by Apollodorus the calculator)도 소개하였다.
+\(5) Diogenes Laertius(c. 3rd century CE)의 *Lives of Eminent Philosophers*에서 Pamphila of Epidaurus가 탈레스(Thales)가 원에 직각삼각형을 내접시킨 최초의 인물이라고 적는다. 다만, Diogenes Laertius는 같은 대목에서 피타고라스(Pythagoras)를 관련 인물로 언급하는 주장(by Apollodorus the calculator)도 소개하였다.
 
 \(6) 기원전 6세기경 밀레토스(Miletus)는 소아시아의 번성한 이오니아계(Ionian) 항구 도시였다.
 
@@ -97,7 +97,11 @@ $$
 
 ![Miletus, c.600 BCE. *ChatGPT 생성 이미지*](6-miletos-street.png){fig-align="center"}
 
-\(7) 기원전 6세기경, 중국은 춘추시대(春秋時代, 770-476 BCE)에 해당하였다. 춘추(春秋)는 공자(孔子)가 편찬했다고 전해지는 노(魯)나라의 역사서 《춘추(春秋)》(기원전 722년부터 기원전 481년까지의 역사를 기록, 사서오경(四書五經) 중 하나)에서 유래한다.
+\(7) 기원전 6세기경, 중국은 춘추시대(春秋時代, 770-476 BCE)에 해당하였다. 
+
+::: {style="font-size: 0.85em; color: gray;"}
+춘추(春秋)는 공자(孔子)가 편찬했다고 전해지는 노(魯)나라의 역사서 《춘추(春秋)》(기원전 722년부터 기원전 481년까지의 역사를 기록, 사서오경(四書五經) 중 하나)에서 유래한다.
+:::
 
 ![임치(臨淄, 제나라(齊國) 수도), c.600 BCE. *ChatGPT 생성 이미지*](7-linzi-600bc.png){fig-align="center"}
 
