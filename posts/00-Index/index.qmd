@@ -10,3 +10,4 @@ toc: true
 |:---|:---|
 | ca. 7-6th c. BCE | [Thales's Theorem](../01-BCE/001-Thales-Theorem/index.qmd) |
 | ca. 6th c. BCE | [Pythagorean Theorem](../01-BCE/002-Pythagorean-Theorem/index.qmd) |
+| ca. 5th c. BCE | [Physical Cause of Eclipses](../01-BCE/003-Physical-Cause-Eclipses/index.qmd) |
