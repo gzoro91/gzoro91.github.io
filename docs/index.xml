@@ -10,7 +10,142 @@
 <atom:link href="https://gzoro91.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>A pursuit of understanding for its own sake</description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 15:00:00 GMT</lastBuildDate>
+<item>
+  <title>The Physical Cause of Eclipses</title>
+  <link>https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="식蝕-eclipses에-대한-아낙사고라스anaxagoras의-설명" class="level2">
+<h2 class="anchored" data-anchor-id="식蝕-eclipses에-대한-아낙사고라스anaxagoras의-설명">1. 식(蝕, eclipses)에 대한 아낙사고라스(Anaxagoras)의 설명</h2>
+<p>아낙사고라스(Anaxagoras, c.500-428 BCE)는 일반적으로 식(蝕) 현상의 원인을 최초로 규명한 자로 여겨진다. 아낙사고라스(Anaxagoras)는 “The Moon is eclipsed when the Earth obstructs it, and sometimes also when bodies beneath the Moon obstruct it; the Sun is eclipsed at new moon when the Moon obstructs it(월식은 지구가 달을 가릴 때, 그리고 때때로 달 아래의 천체들이 달을 가릴 때 일어나며, 일식은 삭(朔)일 때 달이 태양을 가리면 일어난다).”라고 주장하였다고 한다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/1-solar-eclipse.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/2-lunar-eclipse.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+</figure>
+</div>
+<div style="font-size: 0.85em; color: gray;">
+<p>히폴리토스(Hippolytus of Rome, c.&nbsp;70–235 CE), 《모든 이단의 논박》(<em>Refutation of All Heresies</em>), Book I, 8.9–10 (DK 59 A42), translated by J. H. MacMahon.에서 아낙사고라스(Anaxagoras)가 식(蝕) 현상을 위와 같이 설명했다고 적는다.</p>
+</div>
+<p>단, 아낙사고라스(Anaxagoras)는 월식(Lunar Eclipse)의 원인으로 “달 아래의 천체들(bodies beneath the Moon)”의 가림을 들고 있는데, 현대적 관점에서는 틀린 주장이다. 월식이 일식보다 자주 일어나기 때문에 위와 같이 추정한 것으로 추측된다.</p>
+</section>
+<section id="주석" class="level2">
+<h2 class="anchored" data-anchor-id="주석">2. 주석</h2>
+<p>(1) 바빌로니아인(Babylonians)들은 1,000년 이상 천체를 관측 및 기록해 왔고, 일부 항성(fixed star)을 기준 별(Normal Stars)로 하여 그 거리를 기록함으로써 후대에도 좋은 참고 자료가 되었다고 한다.</p>
+<div style="font-size: 0.85em; color: gray;">
+<ul>
+<li>항성(fixed star, 恒星)의 움직임은 항성이 지구로부터 상당히 먼 거리에 떨어져 있는 탓에 (당시에는 항성이 지구를 돈다고 생각하였으나) 지구의 자전에 의한 움직임을 제외하면 하늘에서의 자리가 고정되어 있는 것처럼 보였고, 이는 하늘에서 보이는 각 항성들 사이의 간격(각거리)이 일정하게 유지된다는 점을 통해 확인할 수 있었다(배치가 일정한 항성들을 이어 별자리를 만들었다).</li>
+<li>반면, 태양, 달, 행성(planet, 行星)들은 고정된 항성들 사이를 움직였다. *planet은 방랑자란 뜻의 고대 그리스어 <em>πλανήτης</em>에서 유래했다고 한다.</li>
+</ul>
+</div>
+<p>(1.1) 바빌로니아인(Babylonians)들은 태음태양력(lunisolar calendar)을 사용하였고, 기원전 500년 경에는 1년을 12 삭망월(synodic month)로 하되, 19년간 7개의 삭망월을 더하여 계절을 맞추었다(the Metonic Cycle). 현대의 기준으로 보면 235삭망월과 19회귀년은 아래와 같이 약 2시간 5분의 차이가 있다.</p>
+<ul>
+<li>235 삭망월(synodic lunar months) = 6,939.689일</li>
+<li>19 회귀년(tropical solar years) = 6,939.602일</li>
+<li>차이 = 0.087일 (약 2시간 5분)</li>
+</ul>
+<p><img src="https://latex.codecogs.com/png.latex?%0A19%20%5Ctimes%2012%20+%207%20=%20235%0A"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A235%20%5Ctext%7B%20lunar%20months%7D%20%5Capprox%2019%20%5Ctext%7B%20solar%20years%7D%0A"></p>
+<div style="font-size: 0.85em; color: gray;">
+<ul>
+<li>항성월(sidereal month): 항성(fixed star)을 기준으로 하여 달이 지구 주위를 정확히 한 바퀴(360°) 돌아 원래 자리로 돌아오는 데 걸리는 시간. 약 27.3217일. *sidereal은 별(star)이란 뜻의 라틴어 <em>sīdus</em>로부터 유래했다고 한다.</li>
+<li>삭망월(synodic month): 달의 위상(모양)이 삭(new moon)에서 다음 삭으로(또는 보름에서 다음 보름으로) 되돌아오는 데 걸리는 시간. 약 29.5306일.</li>
+<li>항성년(sidereal year): 항성(fixed star)을 기준으로 하여 지구가 태양 주위를 정확히 한 바퀴(360°) 돌아 원래 자리로 돌아오는 데 걸리는 시간. 약 365.2564일.</li>
+<li>회귀년(tropical year): 춘분점(vernal equinox)을 기준으로 하여 태양이 겉보기 경로를 따라 다시 춘분점으로 돌아오는데 걸리는 시간. 약 365.2422일. 세차운동(precession)으로 인하여 춘분점이 태양의 겉보기 이동 방향과 반대(서쪽)로 밀리기 때문에, 태양이 항성 기준 원래 별자리 위치로 돌아오기 전에 먼저 춘분점을 지난다. 따라서 회귀년이 항성년보다 약 20분 짧다. 계절에 1년을 맞추는 기준이므로 현대에도 대부분의 달력은 회귀년을 사용하여 조정한다.</li>
+</ul>
+</div>
+<p>(1.2) 바빌로니아인(Babylonians)의 천체 관측 기록을 보면, 별의 뜨고 짐(출몰; 出沒, 특히 새벽 출현; heliacal rising), 행성의 가시(visibility)·불가시(출현 및 최종 가시), 이른바 <em>‘ziqpu’ 별</em>들의 자오선(meridian) 통과(culmination; 중천) 시점을 체계적으로 기록해 두었음을 알 수 있다.</p>
+<div style="font-size: 0.85em; color: gray;">
+<p>바빌로니아인(Babylonians)들은 적어도 기원전 7세기 경에는 <em>ziqpu 별</em>이라 불리는 일련의 항성들이 자오선(meridian)을 통과하는 현상(중천)을 관측하고, 이를 시각을 측정하기 위한 천문학적 기준으로 활용하였다고 한다. 다만, 이들이 자오선을 오늘날과 같이 대원(大圓, great circle)으로 인식하였는지는 불분명하다.</p>
+</div>
+<p>(1.3) 바빌로니아인(Babylonians)들은 최소 기원전 6 - 5세기경에는 월식의 주기를 223 삭망월(synodic month)로 특정했다고 한다. 현대적 관점에서도 이는 242 교점월(draconic months) 및 239 근점월(anomalistic months)과 거의 일치하므로, 태양, 지구, 달의 상대적 위치가 거의 동일해지는 시점으므로, 월식의 반복 주기로서 매우 정확한 값이 된다. 이를 사로스(Saros) 주기라고 한다.</p>
+<p>한편, Saros 주기가 약 6,585.32일(약 18년 11일 8시간)이므로 8시간의 차이로 인해 Saros 주기마다 월식이 발생하는 지역이 약 120°씩 서쪽으로 이동하게 되는데, Saros 주기가 3번 반복되면(<img src="https://latex.codecogs.com/png.latex?8%5Ctext%7B%20h%7D%20%5Ctimes%203%20=%2024%5Ctext%7B%20h%7D">) 약 54년 34일이 되어, 월식이 발생하는 지역이 다시 원래 위치로 돌아오게 된다. 이를 Exeligmos 주기라고 한다.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 80%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/3-synodic-month.svg" class="img-fluid" style="width:100.0%"></td>
+<td style="text-align: left;"><strong>Synodic month (삭망월)</strong> <br> 약 29.5306일 <br> 태양·지구·달의 상대 각도(달의 위상)가 되돌아오는 간격</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><img src="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/4-draconic-month.png" class="img-fluid" style="width:100.0%"></td>
+<td style="text-align: left;"><strong>Draconic month (교점월)</strong> <br> 약 27.2122일 <br> 달 궤도가 황도(ecliptic)를 가로지르는 승교점·강교점(ascending node·descending node) 중 동일한 교점을 다시 지나는 주기</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><img src="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/5-anomalistic-month.svg" class="img-fluid" style="width:100.0%"></td>
+<td style="text-align: left;"><strong>Anomalistic month (근점월)</strong> <br> 약 27.5546일 <br> 달이 지구에 가장 가까운 지점으로 돌아오는 주기.</td>
+</tr>
+</tbody>
+</table>
+<div style="font-size: 0.85em; color: gray;">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Lunar period</th>
+<th style="text-align: right;">Number of cycles</th>
+<th style="text-align: right;">Total duration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Synodic month (삭망월)</td>
+<td style="text-align: right;">223</td>
+<td style="text-align: right;">6,585.3223 days</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Draconic month (교점월)</td>
+<td style="text-align: right;">242</td>
+<td style="text-align: right;">6,585.3575 days</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Anomalistic month (근점월)</td>
+<td style="text-align: right;">239</td>
+<td style="text-align: right;">6,585.5375 days</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><br> (1.4) 바빌로니아인(Babylonians)들은 달의 경로에 있는 별자리들(약 17-18개)을 기록하였는데, 이것이 황도 12궁(the zodiac)의 직접적 기원이라고 추정된다.</p>
+<p>(2) 파르메니데스(Parmenides, c.515–450 BCE)는 달이 태양빛을 받아 빛을 내는 것으로 인식하였다는 가장 이른 시기의 인물로 알려져 있다.</p>
+<p>(3) 달의 궤도면은 황도면에 비하여 약 5.145° 기울어져 있다. 이는 달이 보름달(Full Moon)일 때 항상 월식이 일어나지 않고, 삭(朔, New Moon)일 때 항상 일식이 일어나지 않는 이유이다. 달이 황도와 만나는 교점 부근에 위치하여야만 태양, 지구, 달이 일직선상에 놓이게 되므로 월식과 일식이 일어나게 된다. 아낙사고라스(Anaxagoras)가 이를 알고 있었는지는 분명치 않다.</p>
+<p>(4) 기원전 490년 아테네(Athens)는 마라톤 전투(Battle of Marathon)에서 페르시아 제국(Persian Empire)을 상대로 승리하였고, 기원전 480년에는 그리스 연합군이 살라미스 해전(Battle of Salamis)에서 페르시아 제국을 상대로 승리하였다. 그리스 연합군(Hellenic League)은 기원전 479년 플라타이아 전투(Battle of Plataea) 및 미칼레 해전(Battle of Mycale)에서 승리하여 페르시아 제국의 침략을 종식시켰다.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/6-athens.png" class="img-fluid figure-img"></p>
+<figcaption>아테네(Athens), c.470 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
+</figure>
+</div>
+<p>아낙사고라스(Anaxagoras)는 아테네를 황금시대로 이끌었던 페리클레스(Pericles)의 스승이자 가까운 벗으로 알려져 있다.</p>
+<p>(5) 기원전 5세기경 아직 중국은 춘추시대(春秋時代, 770-403 BCE)에 해당하였고, 춘추시대의 최강대국 중 하나였던 진(晉)나라가 가신이었던 한(韓)·위(魏)·조(趙) 세 가문에 의해 분할된 삼가분진(三家分晉)으로 춘추시대가 막을 내리게 된다(기원전 453년(진양 전투)에 실질적으로 영토가 나뉘었고, 기원전 403년 주 위열왕이 이들을 공식적인 제후로 인정).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/7-xintian.png" class="img-fluid figure-img"></p>
+<figcaption>신전(新田, 진나라(晉) 수도, 현 허우마 시 일대), c.403 BCE. <em>ChatGPT 생성 이미지</em></figcaption>
+</figure>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>BCE</category>
+  <category>Astronomy</category>
+  <guid>https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/</guid>
+  <pubDate>Sat, 02 Jan 2027 15:00:00 GMT</pubDate>
+  <media:content url="https://gzoro91.github.io/posts/01-BCE/003-Physical-Cause-Eclipses/6-athens.png" medium="image" type="image/png" height="81" width="144"/>
+</item>
 <item>
   <title>Pythagorean Theorem</title>
   <link>https://gzoro91.github.io/posts/01-BCE/002-Pythagorean-Theorem/</link>
@@ -333,6 +468,10 @@
 <td style="text-align: left;">ca. 6th c.&nbsp;BCE</td>
 <td style="text-align: left;"><a href="../../posts/01-BCE/002-Pythagorean-Theorem/index.html">Pythagorean Theorem</a></td>
 </tr>
+<tr class="odd">
+<td style="text-align: left;">ca. 5th c.&nbsp;BCE</td>
+<td style="text-align: left;"><a href="../../posts/01-BCE/003-Physical-Cause-Eclipses/index.html">Physical Cause of Eclipses</a></td>
+</tr>
 </tbody>
 </table>
 
@@ -341,7 +480,7 @@
 
  ]]></description>
   <guid>https://gzoro91.github.io/posts/00-Index/</guid>
-  <pubDate>Sat, 02 Jan 2027 16:22:24 GMT</pubDate>
+  <pubDate>Sat, 02 Jan 2027 16:38:12 GMT</pubDate>
 </item>
 </channel>
 </rss>
